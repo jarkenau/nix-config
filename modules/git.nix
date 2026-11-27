@@ -4,6 +4,7 @@
 {
   programs.git = {
     enable = true;
+    lfs.enable = true;
     settings = {
       user.name = "Julian Arkenau";
       user.email = "arkenaujulian@gmail.com";
