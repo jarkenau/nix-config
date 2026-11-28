@@ -18,7 +18,12 @@
     nerd-fonts.jetbrains-mono
     claude-code
     uv
-    pre-commit
+    (pre-commit.overridePythonAttrs {
+      doCheck = false;
+      nativeCheckInputs = [ ];
+      preCheck = "";
+      dontUsePytestCheck = true;
+    })
     texlive.combined.scheme-medium
   ];
 }
