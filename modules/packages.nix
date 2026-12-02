@@ -5,7 +5,6 @@
   home.packages = with pkgs; [
     git
     zsh
-    vim
     tmux
     fzf
     ripgrep
