@@ -17,6 +17,7 @@
     nerd-fonts.jetbrains-mono
     claude-code
     uv
+    ruby
     (pre-commit.overridePythonAttrs {
       doCheck = false;
       nativeCheckInputs = [ ];
